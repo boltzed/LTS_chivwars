@@ -1,0 +1,19 @@
+{
+  "repo_url": "https://github.com/boltzed/LTS_chivwars",
+  "name": "LTS Chivwars",
+  "description": "A last team standing map set in deep space among starships and a real scan of the asteroid Bennu.",
+  "mod_type": "Shared",
+  "authors": [
+    "boltzed"
+  ],
+  "dependencies": [],
+  "tags": [
+    "Map"
+  ],
+  "maps": [
+    "LTS_chivwars"
+  ],
+  "options": {
+    "actor_mod": false
+  }
+}
