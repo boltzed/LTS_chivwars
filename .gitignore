@@ -1,0 +1,3 @@
+# Third-party Fab assets: shipped cooked in the release pak only, never uploaded as source
+Content/HiRezSpaceshipsFree/*
+!Content/HiRezSpaceshipsFree/Maps/
